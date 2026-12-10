@@ -1,1 +1,1 @@
-Mensagem da branch main
+Mensagem resolvida: versao da main + branch kata-merge-conflict
