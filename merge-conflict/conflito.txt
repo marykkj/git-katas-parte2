@@ -1,0 +1,1 @@
+Mensagem da branch kata-merge-conflict
